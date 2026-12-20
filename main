@@ -1,4 +1,4 @@
-#!name=https://raw.githubusercontent.com/teongweii/Module_IOS/refs/heads/main/All_In_One.sgmodule
+#!name=All-in-one
 #!desc=Được tổng hợp bởi Đinh Duy Vinh
 #!author=duyvinh09
 #!homepage=https://module-ios.netlify.app
@@ -6,7 +6,7 @@
 #!moduleUrl=https://raw.githubusercontent.com/duyvinh09/Module_IOS/refs/heads/main/All_In_One.sgmodule
 #!icon=https://module-ios.netlify.app/assets/img/shadowrocket.webp
 #!howtouse=Shadowrocket
-#Shadowrocket Configuration - All in one
+#Shadowrocket Configuration - All-in-one
 
 [Rule]
 AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,UDP)),REJECT
